@@ -19,3 +19,10 @@ This is my first Android database project, built using Kotlin and Android Studio
 Currently in development.
 
 More updates coming soon!
+## Screenshots
+
+### Firebase Project
+![Firebase](firebase-project.png)
+
+### Android Studio
+![Android Studio](android-studio-code.png)
