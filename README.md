@@ -26,3 +26,6 @@ More updates coming soon!
 
 ### Android Studio
 ![Android Studio](android-studio-code.png)
+
+### Firebase Connection Successful
+![Firebase Connected](firebase-connected.png)
